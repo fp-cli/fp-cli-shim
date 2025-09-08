@@ -1,3 +1,3 @@
-# WP-CLI shim
+# FP-CLI shim
 
-Composer-based WP-CLI Phar offering stable and nightly [builds](https://github.com/wp-cli/builds).
+Composer-based FP-CLI Phar offering stable and nightly [builds](https://github.com/fp-cli/builds).

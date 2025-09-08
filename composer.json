@@ -1,12 +1,12 @@
 {
-    "name": "wp-cli/wp-cli-shim",
-    "description": "Composer-based WP-CLI Phar",
+    "name": "fp-cli/fp-cli-shim",
+    "description": "Composer-based FP-CLI Phar",
     "license": ["MIT"],
     "require": {
         "php": ">=5.6"
     },
     "conflict": {
-        "wp-cli/wp-cli" : "*"
+        "fp-cli/fp-cli" : "*"
     },
-    "bin": ["wp"]
+    "bin": ["fp"]
 }
