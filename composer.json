@@ -1,12 +1,12 @@
 {
-    "name": "fp-cli/fp-cli-shim",
-    "description": "Composer-based FP-CLI Phar",
+    "name": "fin-cli/fin-cli-shim",
+    "description": "Composer-based FIN-CLI Phar",
     "license": ["MIT"],
     "require": {
         "php": ">=5.6"
     },
     "conflict": {
-        "fp-cli/fp-cli" : "*"
+        "fin-cli/fin-cli" : "*"
     },
-    "bin": ["fp"]
+    "bin": ["fin"]
 }
